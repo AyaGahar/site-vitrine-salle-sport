@@ -18,5 +18,5 @@ export default function NavBarComp() {
         </Navbar.Collapse>
       </Container>
     </Navbar>
-  );
+  ); 
 }
